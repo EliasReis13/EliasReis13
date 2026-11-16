@@ -1,79 +1,104 @@
-<!--título-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h1 style="display: inline-block">Hello World!</h1></summary>
-</div>
+<div align="center">
 
-<!-- Presentation -->
-<p>
-  Hi 👋, I'm Elias Reis! A passionate tech enthusiast and Information Systems student at UNEB (University of the State of Bahia, Brazil).
+# Hi 👋, I'm Elias Reis
 
-  - 🌱 I’m currently learning backend development and exploring AI & robotics—fascinated by how technology can shape the future!
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=Data+Science+Intern;Information+Systems+Student+%40+UNEB;Backend+Development+Enthusiast;Former+AI+%26+Robotics+Researcher+(RoboCup%40Home);Always+curious%2C+always+coding." alt="Typing animation" />
 
-  - 🔭 I am Seeking my first job opportunity in tech, with a dream to work in backend development and contribute to innovative projects.
+<br/>
 
-  - 💡 Always curious, always coding.
-</p>
-
-<!-- Dropdown -->
-<details>
-  <summary>👨‍💻 More about me</summary>
-
-  - 💬 I am 23 years old, currently living in Brazil. I am proficient in English, with experience in reading technical documentation and communicating with international teams. I have experience with C, Python, Java, NLP (Natural Language Processing), Artificial Intelligence (and ROS2 (Robot Operating System).
-    
-  - 📚 I am also a member of the Center for Research in Computer Architecture, Intelligent Systems, and Robotics (ACSO) at UNEB (University of the State of Bahia), where I conduct research on the application of artificial intelligence (AI) in robotics as part of the RoboCup@Home league through a scientific initiation program.
-    
-  - ⚡ I enjoy reading, whether it's a good book, manga, or comics, as well as watching movies, playing games, and exploring robotics! I believe that our personal interests contribute to a more refined perception of things and problem-solving.
-</details>
-
-<!-- Links -->
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/eliasreis017/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elias-reis-/)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seuemail@gmail.com)
-<!-- [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](--) -->
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seuemail@gmail.com)
 
-<!-- GithubStats -->
-![EliasReis13 GitHub stats](https://github-readme-stats.vercel.app/api?username=EliasReis13&show_icons=true&theme=midnight-purple)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=EliasReis13&layout=compact&theme=midnight-purple)](https://github.com/anuraghazra/github-readme-stats)
+</div>
 
-<!-- Portfolio -->
-## Portfolio:
-- Loading ...
+---
+
+## 👨‍💻 About me
+
+A passionate tech enthusiast and Information Systems student at **UNEB** (University of the State of Bahia, Brazil), fascinated by how technology can shape the future.
+
+- 📊 Currently working as a **Data Science Intern**
+- 🌱 Learning **backend development** and exploring **AI & robotics**
+- 🔭 Looking to grow in tech, with the dream of working in backend and contributing to innovative projects
+- 🔬 Former member of **ACSO** (Center for Research in Computer Architecture, Intelligent Systems, and Robotics) at UNEB, where I researched AI applied to robotics in the **RoboCup@Home** league through a scientific initiation program
+- 🌎 Proficient in English, with experience reading technical documentation and communicating with international teams
+- 💡 Always curious, always coding
+
+<details>
+<summary>📚 More about me</summary>
+<br/>
+
+- 🎂 24 years old, living in Brazil
+- 🧠 Experience with **C, Python, Java, NLP, Artificial Intelligence** and **ROS2**
+- ⚡ I enjoy reading (books, manga and comics), watching movies, playing games and exploring robotics. I believe our personal interests contribute to a more refined perception of things and to better problem-solving.
+
+</details>
+
+---
 
 ## 🔥 Skills
-<!-- Skills: Programming Languages -->
-  <div style="flex-basis: 48%;">
-    <h3>Programming Languages</h3>
-    <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"/>
-    <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"/>
-    <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"/>
-    <img align="center" alt="C" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"/>
-    <img align="center" alt="Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
-  </div>
-  
-  <!-- Skills: Tools & Frameworks -->
-  <div style="flex-basis: 48%;">
-    <h3>Tools & Frameworks</h3>
-    <img align="center" alt="VScode" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"/>
-    <img align="center" alt="Git" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"/>
-    <img align="center" alt="GitLab" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg"/>
-    <img align="center" alt="Linux" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"/>
-    <img align="center" alt="Jupyter" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg"/>
-    <img align="center" alt="ROS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ros/ros-original-wordmark.svg"/>
 
-  </div>
-  
-  <!-- Skills: Libraries -->
-  <div style="flex-basis: 48%;">
-    <h3>Libraries</h3>
-    <img align="center" alt="Numpy" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg"/>
-    <img align="center" alt="Pandas" src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/>
-    
-  </div>
+**Languages**
 
-  <!-- Skills: AI & Deep Learning -->
-  <div style="flex-basis: 48%;">
-    <h3>AI & Deep Learning</h3>
-    <img align="center" alt="PyTorch" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg"/>
-    <img align="center" alt="Transformers" height="30" width="40" src="https://huggingface.co/datasets/huggingface/brand-assets/resolve/main/hf-logo.svg"/>
-  </div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**AI & Deep Learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![NLP](https://img.shields.io/badge/NLP-8A2BE2?style=flat-square)
+
+**Libraries**
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+**Robotics**
+
+![ROS2](https://img.shields.io/badge/ROS2-22314E?style=flat-square&logo=ros&logoColor=white)
+![RoboCup@Home](https://img.shields.io/badge/RoboCup%40Home-0A66C2?style=flat-square)
+
+**Tools**
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+---
+
+## 🚀 Featured projects
+
+<div align="center">
+
+[![uber-distributed](https://github-readme-stats.vercel.app/api/pin/?username=EliasReis13&repo=uber-distributed&theme=midnight-purple)](https://github.com/EliasReis13/uber-distributed)
+[![Genshop-Triagem](https://github-readme-stats.vercel.app/api/pin/?username=EliasReis13&repo=Genshop-Triagem&theme=midnight-purple)](https://github.com/EliasReis13/Genshop-Triagem)
+
+[![GerenciadorDeIPs](https://github-readme-stats.vercel.app/api/pin/?username=EliasReis13&repo=GerenciadorDeIPs&theme=midnight-purple)](https://github.com/EliasReis13/GerenciadorDeIPs)
+
+</div>
+
+---
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img height="180" alt="EliasReis13 GitHub stats" src="https://github-readme-stats.vercel.app/api?username=EliasReis13&show_icons=true&theme=midnight-purple&hide_border=true" />
+<img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EliasReis13&layout=compact&theme=midnight-purple&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+💬 Let's connect! Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/elias-reis-/).
+
+</div>
