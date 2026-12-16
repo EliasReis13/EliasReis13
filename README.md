@@ -140,7 +140,7 @@
 
 <br/><br/>
 
-<img width="100%" alt="Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=EliasReis13&bg_color=13111c&color=cbd5e1&line=a78bfa&point=38bdf8&area=true&area_color=a78bfa&border_color=2e2a45&custom_title=Contribution%20Activity" />
+<img width="92%" alt="Contribution Activity Graph" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EliasReis13&theme=tokyonight" />
 
 </div>
 
