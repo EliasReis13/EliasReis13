@@ -115,15 +115,18 @@
 
 <div align="center">
 
+<a href="https://github.com/EliasReis13/lara">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=EliasReis13&repo=lara&bg_color=13111c&title_color=a78bfa&icon_color=38bdf8&text_color=cbd5e1&border_color=2e2a45&border_radius=10" alt="lara" />
+</a>
 <a href="https://github.com/EliasReis13/uber-distributed">
   <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=EliasReis13&repo=uber-distributed&bg_color=13111c&title_color=a78bfa&icon_color=38bdf8&text_color=cbd5e1&border_color=2e2a45&border_radius=10" alt="uber-distributed" />
-</a>
-<a href="https://github.com/EliasReis13/Genshop-Triagem">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=EliasReis13&repo=Genshop-Triagem&bg_color=13111c&title_color=a78bfa&icon_color=38bdf8&text_color=cbd5e1&border_color=2e2a45&border_radius=10" alt="Genshop-Triagem" />
 </a>
 
 <br/>
 
+<a href="https://github.com/EliasReis13/Genshop-Triagem">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=EliasReis13&repo=Genshop-Triagem&bg_color=13111c&title_color=a78bfa&icon_color=38bdf8&text_color=cbd5e1&border_color=2e2a45&border_radius=10" alt="Genshop-Triagem" />
+</a>
 <a href="https://github.com/EliasReis13/GerenciadorDeIPs">
   <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=EliasReis13&repo=GerenciadorDeIPs&bg_color=13111c&title_color=a78bfa&icon_color=38bdf8&text_color=cbd5e1&border_color=2e2a45&border_radius=10" alt="GerenciadorDeIPs" />
 </a>
