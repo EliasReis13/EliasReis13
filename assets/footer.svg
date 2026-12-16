@@ -1,0 +1,61 @@
+<svg width="1200" height="112" viewBox="0 0 1200 112" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footer-bg" x1="0" y1="0" x2="1200" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D0B14"/>
+      <stop offset="50%" stop-color="#141124"/>
+      <stop offset="100%" stop-color="#0E1320"/>
+    </linearGradient>
+    <linearGradient id="top-line" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#A78BFA" stop-opacity="0.75"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wave-1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.22"/>
+    </linearGradient>
+    <clipPath id="footer-clip">
+      <rect x="1" y="1" width="1198" height="110" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .wave-a {
+      animation: waveMove 10s linear infinite;
+    }
+    .wave-b {
+      animation: waveMoveReverse 14s linear infinite;
+    }
+    @keyframes waveMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-600px); }
+    }
+    @keyframes waveMoveReverse {
+      0% { transform: translateX(-600px); }
+      100% { transform: translateX(0); }
+    }
+  </style>
+
+  <g clip-path="url(#footer-clip)">
+    <rect x="0" y="0" width="1200" height="112" fill="url(#footer-bg)"/>
+    <rect x="0" y="0" width="1200" height="2" fill="url(#top-line)"/>
+
+    <!-- Animated subtle waves -->
+    <g class="wave-a" opacity="0.65">
+      <path d="M0 92 Q 150 68 300 92 T 600 92 T 900 92 T 1200 92 T 1500 92 T 1800 92 L 1800 112 L 0 112 Z" fill="url(#wave-1)"/>
+    </g>
+    <g class="wave-b" opacity="0.45">
+      <path d="M0 98 Q 150 78 300 98 T 600 98 T 900 98 T 1200 98 T 1500 98 T 1800 98 L 1800 112 L 0 112 Z" fill="#A78BFA" fill-opacity="0.16"/>
+    </g>
+
+    <text x="600" y="45" text-anchor="middle" fill="#E2E8F0" font-size="14" class="mono">Always curious, always coding.</text>
+    <text x="600" y="69" text-anchor="middle" fill="#94A3B8" font-size="12" class="mono">Thanks for visiting — let's build something meaningful together.</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="110" rx="14" stroke="#2E2A45" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg width="1200" height="16" viewBox="0 0 1200 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="div-base" x1="0" y1="8" x2="1200" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2E2A45" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#2E2A45" stop-opacity="0.8"/>
+      <stop offset="80%" stop-color="#2E2A45" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#2E2A45" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="div-beam" x1="0" y1="8" x2="1200" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .beam {
+      stroke-dasharray: 180 1200;
+      animation: slide 4.8s ease-in-out infinite;
+    }
+    @keyframes slide {
+      0% { stroke-dashoffset: 1380; }
+      100% { stroke-dashoffset: 0; }
+    }
+  </style>
+  <line x1="0" y1="8" x2="1200" y2="8" stroke="url(#div-base)" stroke-width="1.5"/>
+  <line x1="0" y1="8" x2="1200" y2="8" stroke="url(#div-beam)" stroke-width="2" stroke-linecap="round" class="beam"/>
+</svg>
